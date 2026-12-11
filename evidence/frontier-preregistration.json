@@ -1,0 +1,26 @@
+{
+  "mechanism": "snapshot-bound query-adaptive audit-and-fallback retrieval",
+  "frozen_before_evaluation": "2026-12-10T22:00:00-05:00",
+  "selection_fixture_count": 12,
+  "evaluation_fixture_count": 36,
+  "fixture_sha256": {
+    "calibration": "0c8014171242b269a096b7eba433be06cf757033139c8dd7d44565b92f91bd18",
+    "held_out": "d441c5b612962f56b4a0d12cc4b340588abd523e7b692e9f95b4f0d242afd0c9"
+  },
+  "baseline": "title-token overlap with no body, alias, relationship, intent expansion, epoch, or fallback",
+  "candidate": "bounded multi-view Rust retrieval with RuGraph evidence receipt, immutable epoch, AgenticOW overlay, and exact fallback",
+  "thresholds": {
+    "candidate_top3_recall_min": 0.85,
+    "top3_recall_gain_min": 0.15,
+    "canonical_link_mismatch_max": 0,
+    "stale_result_exposure_max": 0,
+    "replay_mismatch_max": 0,
+    "exact_fallback_rate_max": 0.45
+  },
+  "non_claims": [
+    "No PQR-Search theorem is implemented or claimed.",
+    "Authored fixtures do not establish real-user accuracy.",
+    "Intent expansion is deterministic vocabulary, not semantic understanding.",
+    "Canonical links are preserved references, not proof that a remote source is authoritative or accessible."
+  ]
+}

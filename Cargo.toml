@@ -1,0 +1,31 @@
+[package]
+name = "wherebuilt"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+description = "Local-first Rust/WASM project recall with evidence-bound origin links"
+repository = "https://github.com/nicholas-ruest/wherebuilt"
+publish = false
+include = [
+  "/src/**", "/web/src/**", "/tests/**", "/docs/**", "/evidence/**",
+  "/scripts/**", "/Cargo.toml", "/Cargo.lock", "/rust-toolchain.toml",
+  "/package.json", "/package-lock.json", "/index.html", "/README.md", "/LICENSE"
+]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+lol_html = { version = "3.0", git = "https://github.com/cloudflare/lol-html.git", rev = "688644c3a38bf3a75ee0414860918c861938a363" }
+ruvector-language = { version = "0.1", git = "https://github.com/ruvnet/ruGraph.git", rev = "d66d976c0ba8fa792fcf024c2a07b51480e4fbf1" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+wasm-bindgen = "=0.2.105"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"

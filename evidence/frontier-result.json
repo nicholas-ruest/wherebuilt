@@ -1,0 +1,13 @@
+{
+  "calibration_fixtures": 12,
+  "held_out_fixtures": 36,
+  "baseline_top3_recall": 0.19444444444444445,
+  "candidate_top3_recall": 0.9722222222222222,
+  "top3_recall_gain": 0.7777777777777778,
+  "canonical_link_mismatch": 0,
+  "stale_result_exposure": 0,
+  "replay_mismatch": 0,
+  "exact_fallbacks": 15,
+  "exact_fallback_rate": 0.4166666666666667,
+  "passed": true
+}

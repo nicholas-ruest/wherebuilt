@@ -1,0 +1,14 @@
+[
+  {"query":"paper scout sqlite ledger","expected_project":"frontier-scout"},
+  {"query":"avoid duplicate research themes","expected_project":"frontier-scout"},
+  {"query":"creative proposals same evidence families","expected_project":"idea-orchard"},
+  {"query":"underused evidence roots","expected_project":"idea-orchard"},
+  {"query":"writer momentum prose reorder","expected_project":"story-current"},
+  {"query":"animated story river","expected_project":"story-current"},
+  {"query":"bread sensor proofing comparison","expected_project":"loafline"},
+  {"query":"fermentation residual abstention","expected_project":"loafline"},
+  {"query":"quiet accessible museum path","expected_project":"shadebound"},
+  {"query":"noise heat crowd route","expected_project":"shadebound"},
+  {"query":"room sensor occupancy provenance","expected_project":"worldgraph"},
+  {"query":"agent harness mcp witness","expected_project":"metaharness"}
+]

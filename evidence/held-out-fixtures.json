@@ -1,0 +1,44 @@
+[
+  {"query":"agent that monitors research papers and avoids duplicate ideas using sqlite","expected_project":"frontier-scout"},
+  {"query":"six primary sources clustered into a durable ledger","expected_project":"frontier-scout"},
+  {"query":"research monitor with source provenance","expected_project":"frontier-scout"},
+  {"query":"where was the duplicate theme detector","expected_project":"frontier-scout"},
+  {"query":"paper tracking tool with ruflo memory promotion","expected_project":"frontier-scout"},
+  {"query":"checked database for frontier research","expected_project":"frontier-scout"},
+
+  {"query":"tool that tells when different ideas share the same roots","expected_project":"idea-orchard"},
+  {"query":"semantic family diversity for creative proposals","expected_project":"idea-orchard"},
+  {"query":"glowing route toward unused evidence","expected_project":"idea-orchard"},
+  {"query":"browser local brainstorming diversity studio","expected_project":"idea-orchard"},
+  {"query":"creative options collapsed into one family","expected_project":"idea-orchard"},
+
+  {"query":"speaker draft with a possible attention valley","expected_project":"story-current"},
+  {"query":"compare neighboring passage order without rewriting","expected_project":"story-current"},
+  {"query":"river view of prose momentum","expected_project":"story-current"},
+  {"query":"writing tool for passage bends","expected_project":"story-current"},
+  {"query":"story flow explorer built in rust wasm","expected_project":"story-current"},
+
+  {"query":"compare current dough rise to a successful session","expected_project":"loafline"},
+  {"query":"bread proof curve with sensor calibration","expected_project":"loafline"},
+  {"query":"fermentation tool that abstains outside support","expected_project":"loafline"},
+  {"query":"onnx residual for proofing","expected_project":"loafline"},
+  {"query":"loaf rise time warping demo","expected_project":"loafline"},
+
+  {"query":"gentler indoor path with separate comfort limits","expected_project":"shadebound"},
+  {"query":"step free museum route avoiding heat and crowds","expected_project":"shadebound"},
+  {"query":"library accessibility map rehearsal","expected_project":"shadebound"},
+  {"query":"quiet route planner for a civic venue","expected_project":"shadebound"},
+  {"query":"indoor route that keeps last accepted plan","expected_project":"shadebound"},
+
+  {"query":"privacy aware digital twin for rooms and RF","expected_project":"worldgraph"},
+  {"query":"typed provenance for occupancy sensors","expected_project":"worldgraph"},
+  {"query":"environmental graph of people beliefs and observations","expected_project":"worldgraph"},
+  {"query":"room sensing project without camera assumptions","expected_project":"worldgraph"},
+  {"query":"digital twin built in rust","expected_project":"worldgraph"},
+
+  {"query":"scaffold a branded coding agent with an mcp server","expected_project":"metaharness"},
+  {"query":"agent harness with memory and learning loop","expected_project":"metaharness"},
+  {"query":"witness signed releases for a custom harness","expected_project":"metaharness"},
+  {"query":"build a focused cli for an agent workflow","expected_project":"metaharness"},
+  {"query":"meta tool for codex and claude harnesses","expected_project":"metaharness"}
+]

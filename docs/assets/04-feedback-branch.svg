@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Reversible feedback branch</title><desc id="desc">Confirm, dismiss, and alias feedback enters an AgenticOW-derived child branch that can be checkpointed or rolled back without changing the imported corpus.</desc>
+  <style>text{font-family:ui-monospace,monospace;fill:#eaf8f5}.box{fill:#071f26;stroke:#2b6f6d}.trunk{fill:none;stroke:#43d8e9;stroke-width:5}.branch{fill:none;stroke:#c5a4ff;stroke-width:5;stroke-dasharray:10 10}.head{font-size:22px;font-weight:700}.muted{fill:#8eadad;font-size:14px}@media(prefers-reduced-motion:reduce){animate{display:none}}</style>
+  <rect width="960" height="360" rx="28" fill="#041217"/><text x="48" y="54" class="head">LEARN LOCALLY, ROLLBACK CLEANLY</text>
+  <rect class="box" x="48" y="126" width="188" height="110" rx="18"/><text x="78" y="168" class="head">Base corpus</text><text x="78" y="199" class="muted">immutable import</text><path class="trunk" d="M236 181H430"/><circle cx="430" cy="181" r="12" fill="#43d8e9"/>
+  <path class="branch" d="M430 181C520 181 512 103 620 103M430 181C520 181 512 259 620 259"><animate attributeName="stroke-dashoffset" values="0;-80" dur="3s" repeatCount="indefinite"/></path>
+  <rect class="box" x="620" y="67" width="270" height="90" rx="18"/><text x="652" y="106" class="head">Feedback branch</text><text x="652" y="134" class="muted">confirm · dismiss · alias</text><rect class="box" x="620" y="213" width="270" height="90" rx="18"/><text x="652" y="252" class="head">Rollback</text><text x="652" y="280" class="muted">restore prior checkpoint</text>
+</svg>
