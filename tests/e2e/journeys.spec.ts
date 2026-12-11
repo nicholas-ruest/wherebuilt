@@ -28,9 +28,9 @@ test("happy path traces remembered intent to the canonical origin", async ({ pag
   await expect(page.locator(".constellation")).toBeVisible();
   await expect(page.locator("#receipt-detail")).toContainText("wherebuilt-epoch-7");
   if (testInfo.project.name === "desktop") {
-    await page.screenshot({ path: "docs/screenshots/desktop.png", fullPage: true });
+    await page.screenshot({ path: "docs/screenshots/desktop.png", fullPage: true, animations: "disabled" });
   } else {
-    await page.screenshot({ path: "docs/screenshots/mobile.png", fullPage: true });
+    await page.screenshot({ path: "docs/screenshots/mobile.png", fullPage: true, animations: "disabled" });
   }
   expect(faults).toEqual([]);
 });
