@@ -8,8 +8,8 @@ rust_lines="$(find src -type f -name '*.rs' -exec cat {} + | wc -l | tr -d ' ')"
 presentation_lines="$(find web/src -type f -name '*.ts' -exec cat {} + | wc -l | tr -d ' ')"
 test_lines="$(find tests -type f -name '*.ts' -exec cat {} + | wc -l | tr -d ' ')"
 css_lines="$(find web/src -type f -name '*.css' -exec cat {} + | wc -l | tr -d ' ')"
-generated_js_bytes="$(wc -c < web/generated/wherebuilt.js | tr -d ' ')"
-generated_wasm_bytes="$(wc -c < web/generated/wherebuilt_bg.wasm | tr -d ' ')"
+generated_js_files="$(find web/generated -maxdepth 1 -type f -name '*.js' | wc -l | tr -d ' ')"
+generated_wasm_files="$(find web/generated -maxdepth 1 -type f -name '*.wasm' | wc -l | tr -d ' ')"
 
 cat <<JSON
 {
@@ -20,8 +20,8 @@ cat <<JSON
   "typescript_presentation_transport_lines": ${presentation_lines},
   "typescript_test_lines": ${test_lines},
   "css_lines": ${css_lines},
-  "generated_wasm_glue_bytes": ${generated_js_bytes},
-  "generated_wasm_binary_bytes": ${generated_wasm_bytes},
+  "generated_wasm_glue_files": ${generated_js_files},
+  "generated_wasm_binary_files": ${generated_wasm_files},
   "excluded": ["web/generated", "dist", "target", "node_modules", "evidence fixtures", "docs", "configuration"]
 }
 JSON

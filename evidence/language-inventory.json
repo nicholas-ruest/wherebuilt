@@ -6,7 +6,7 @@
   "typescript_presentation_transport_lines": 668,
   "typescript_test_lines": 273,
   "css_lines": 126,
-  "generated_wasm_glue_bytes": 13453,
-  "generated_wasm_binary_bytes": 1050649,
+  "generated_wasm_glue_files": 1,
+  "generated_wasm_binary_files": 1,
   "excluded": ["web/generated", "dist", "target", "node_modules", "evidence fixtures", "docs", "configuration"]
 }
